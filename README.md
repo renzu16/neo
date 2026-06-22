@@ -16,4 +16,4 @@ A browser-based study app built with vanilla HTML, CSS, and JavaScript.
 - localStorage for data persistence
 
 ## Live Demo
-https://renzu16.github.io/neo/neo.html
+https://vinn-devv.github.io/neo/neo.html
